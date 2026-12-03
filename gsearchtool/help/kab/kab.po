@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2022-10-29 15:36+0200\n"
-"PO-Revision-Date: 2026-06-30 19:17+0000\n"
+"PO-Revision-Date: 2026-12-03 13:18+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Kabyle <https://translate.fedoraproject.org/projects/mate-"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
@@ -45,7 +45,7 @@ msgstr ""
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:35
 msgid "<year>2005</year> <holder>Dennis Cranston</holder>"
-msgstr ""
+msgstr "<year>2005</year> <holder>Dennis Cranston</holder>"
 
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:39
@@ -57,7 +57,7 @@ msgstr ""
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:45
 msgid "<year>2000</year> <holder>Alexander Kirillov</holder>"
-msgstr ""
+msgstr "<year>2000</year> <holder>Alexander Kirillov</holder>"
 
 #. (itstool) path: publisher/publishername
 #: C/index.docbook:58
@@ -83,7 +83,7 @@ msgstr ""
 #: C/index.docbook:78
 #, no-wrap
 msgid "dennis_cranston@yahoo.com"
-msgstr ""
+msgstr "dennis_cranston@yahoo.com"
 
 #. (itstool) path: authorgroup/author
 #: C/index.docbook:73
@@ -111,7 +111,7 @@ msgstr ""
 #. (itstool) path: revdescription/para
 #: C/index.docbook:125
 msgid "Wolfgang Ulbrich"
-msgstr ""
+msgstr "Wolfgang Ulbrich"
 
 #. (itstool) path: revdescription/para
 #: C/index.docbook:127 C/index.docbook:137 C/index.docbook:147
@@ -128,7 +128,7 @@ msgstr ""
 #. (itstool) path: revdescription/para
 #: C/index.docbook:134
 msgid "Joachim Noreiko <email>jnoreiko@yahoo.com</email>"
-msgstr ""
+msgstr "Joachim Noreiko <email>jnoreiko@yahoo.com</email>"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:130
@@ -140,7 +140,7 @@ msgstr ""
 #. (itstool) path: revdescription/para
 #: C/index.docbook:144
 msgid "Dennis Cranston <email>dennis_cranston@yahoo.com</email>"
-msgstr ""
+msgstr "Dennis Cranston <email>dennis_cranston@yahoo.com</email>"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:140
@@ -193,7 +193,7 @@ msgstr ""
 #. (itstool) path: revdescription/para
 #: C/index.docbook:194
 msgid "Alexander Kirillov <email>kirillov@math.sunysb.edu</email>"
-msgstr ""
+msgstr "Alexander Kirillov <email>kirillov@math.sunysb.edu</email>"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:190
@@ -224,7 +224,7 @@ msgstr ""
 #. (itstool) path: article/indexterm
 #: C/index.docbook:212
 msgid "<primary>Search Tool</primary>"
-msgstr ""
+msgstr "<primary>Afecku n unadi</primary>"
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:220
@@ -263,7 +263,7 @@ msgstr ""
 #. (itstool) path: sect1/title
 #: C/index.docbook:227
 msgid "Getting Started"
-msgstr ""
+msgstr "Akken ad nebdu"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:229
@@ -294,7 +294,7 @@ msgstr ""
 msgid ""
 "Choose <menuchoice><guimenuitem>Search for "
 "Files...</guimenuitem></menuchoice>"
-msgstr ""
+msgstr "Fren <menuchoice><guimenuitem>Nadi ifuyla...</guimenuitem></menuchoice>"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:245
@@ -329,6 +329,8 @@ msgid ""
 "external ref='figures/mate-search-tool_window.png' "
 "md5='bb0f097535682e53e6bd43c66f0373c7'"
 msgstr ""
+"external ref='figures/mate-search-tool_window.png' "
+"md5='bb0f097535682e53e6bd43c66f0373c7'"
 
 #. (itstool) path: screenshot/mediaobject
 #: C/index.docbook:260
@@ -366,17 +368,17 @@ msgstr ""
 #. (itstool) path: entry/para
 #: C/index.docbook:294
 msgid "Name Contains Text"
-msgstr ""
+msgstr "Isem yegber aḍris"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:296
 msgid "Example"
-msgstr ""
+msgstr "Amedya"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:298
 msgid "Result"
-msgstr ""
+msgstr "Agmuḍ"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:304
@@ -386,7 +388,7 @@ msgstr ""
 #. (itstool) path: entry/para
 #: C/index.docbook:308
 msgid "<userinput>myfile.txt</userinput>"
-msgstr ""
+msgstr "<userinput>afaylu-inu.txt</userinput>"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:312
@@ -403,7 +405,7 @@ msgstr ""
 #. (itstool) path: entry/para
 #: C/index.docbook:322
 msgid "<userinput>*.[ch]</userinput>"
-msgstr ""
+msgstr "<userinput>*.[ch]</userinput>"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:326
@@ -481,7 +483,7 @@ msgstr ""
 #. (itstool) path: listitem/para
 #: C/index.docbook:353
 msgid "Click <guibutton>Add</guibutton>."
-msgstr ""
+msgstr "Sit ɣef <guibutton>Rnu</guibutton>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:354
@@ -512,12 +514,12 @@ msgstr ""
 #. (itstool) path: table/title
 #: C/index.docbook:361
 msgid "Search Options"
-msgstr ""
+msgstr "Tixtiṛiyin n unadi"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:368
 msgid "Option Name"
-msgstr ""
+msgstr "Isem n textiṛt"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:370
@@ -527,7 +529,7 @@ msgstr "Asnummel"
 #. (itstool) path: entry/para
 #: C/index.docbook:376
 msgid "Contains the text"
-msgstr ""
+msgstr "Yegber aḍris"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:378
@@ -583,17 +585,17 @@ msgstr ""
 #. (itstool) path: entry/para
 #: C/index.docbook:406
 msgid "File is empty"
-msgstr ""
+msgstr "Afaylu-nni d ilem"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:408
 msgid "Search for empty files."
-msgstr ""
+msgstr "Nadi ɣef ifuyla ilmawen."
 
 #. (itstool) path: entry/para
 #: C/index.docbook:412
 msgid "Owned by user"
-msgstr ""
+msgstr "D ayla n useqdac"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:414
@@ -605,7 +607,7 @@ msgstr ""
 #. (itstool) path: entry/para
 #: C/index.docbook:418
 msgid "Owned by group"
-msgstr ""
+msgstr "D ayla n wegraw"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:420
@@ -617,7 +619,7 @@ msgstr ""
 #. (itstool) path: entry/para
 #: C/index.docbook:424
 msgid "Owner is unrecognized"
-msgstr ""
+msgstr "Bab-is ur yettwassen ara"
 
 #. (itstool) path: entry/para
 #: C/index.docbook:426
@@ -771,7 +773,7 @@ msgstr ""
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:508
 msgid "<guimenu>Applications</guimenu> menu"
-msgstr ""
+msgstr "Umuɣ <guimenu>Isnasen</guimenu>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:510
@@ -783,7 +785,7 @@ msgstr ""
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:514
 msgid "Command line"
-msgstr ""
+msgstr "Izirig n inezḍayen"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:516
@@ -793,7 +795,7 @@ msgstr ""
 #. (itstool) path: sect2/title
 #: C/index.docbook:522
 msgid "Disable Quick Search"
-msgstr ""
+msgstr "Tukksa n urmad n unadi arurad"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:523
@@ -823,7 +825,7 @@ msgstr ""
 #. (itstool) path: sect2/para
 #: C/index.docbook:530
 msgid "Key name: org.mate.search-tool.disable-quick-search-second-scan"
-msgstr ""
+msgstr "Isem n tsarut: org.mate.search-tool.disable-quick-search-second-scan"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:532
@@ -843,12 +845,12 @@ msgstr ""
 #. (itstool) path: sect2/para
 #: C/index.docbook:537
 msgid "Key name: org.mate.search-tool.quick-search-excluded-paths"
-msgstr ""
+msgstr "Isem n tsarut: org.mate.search-tool.quick-search-excluded-paths"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:538
 msgid "Default values: [/mnt/*,/media/*,/dev/*,/tmp/*,/proc/*,/var/*]"
-msgstr ""
+msgstr "Azal amezwer: [/mnt/*,/media/*,/dev/*,/tmp/*,/proc/*,/var/*]"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:539
@@ -891,7 +893,7 @@ msgstr ""
 #. (itstool) path: sect2/para
 #: C/index.docbook:551
 msgid "Key name: org.mate.search-tool.show-additional-options"
-msgstr ""
+msgstr "Isem n tsarut: org.mate.search-tool.show-additional-options"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:553

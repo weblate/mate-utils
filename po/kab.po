@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: mate-utils 1.27.0\n"
 "Report-Msgid-Bugs-To: https://mate-desktop.org/\n"
 "POT-Creation-Date: 2023-09-10 10:29+0200\n"
-"PO-Revision-Date: 2026-06-30 19:17+0000\n"
+"PO-Revision-Date: 2026-12-03 13:18+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Kabyle <https://translate.fedoraproject.org/projects/mate-"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: baobab/data/mate-disk-usage-analyzer.desktop.in.in:3
 #: baobab/data/mate-disk-usage-analyzer.appdata.xml.in:7
@@ -657,7 +657,7 @@ msgstr ""
 
 #: gsearchtool/data/org.mate.search-tool.gschema.xml.in:14
 msgid "Disable Quick Search"
-msgstr ""
+msgstr "Tukksa n urmad n unadi arurad"
 
 #: gsearchtool/data/org.mate.search-tool.gschema.xml.in:15
 msgid ""
@@ -921,7 +921,7 @@ msgstr ""
 
 #: gsearchtool/src/gsearchtool.c:88
 msgid "File is empty"
-msgstr ""
+msgstr "Afaylu-nni d ilem"
 
 #: gsearchtool/src/gsearchtool.c:90
 msgid "Owned by _user"
@@ -933,7 +933,7 @@ msgstr ""
 
 #: gsearchtool/src/gsearchtool.c:92
 msgid "Owner is unrecognized"
-msgstr ""
+msgstr "Bab-is ur yettwassen ara"
 
 #: gsearchtool/src/gsearchtool.c:94
 msgid "Na_me does not contain"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2022-10-29 15:36+0200\n"
-"PO-Revision-Date: 2026-06-30 19:17+0000\n"
+"PO-Revision-Date: 2026-12-03 13:18+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Kabyle <https://translate.fedoraproject.org/projects/mate-"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
@@ -85,7 +85,7 @@ msgstr ""
 #. (itstool) path: revdescription/para
 #: C/index.docbook:101
 msgid "Wolfgang Ulbrich"
-msgstr ""
+msgstr "Wolfgang Ulbrich"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:97
@@ -156,7 +156,7 @@ msgstr ""
 #. (itstool) path: sect1/title
 #: C/index.docbook:153
 msgid "Getting Started"
-msgstr ""
+msgstr "Akken ad nebdu"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:155
